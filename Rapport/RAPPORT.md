@@ -1,7 +1,7 @@
 ---
 title: "Rapport technique – Timber : La Revanche du Bûcheron"
 subtitle: "INFO4006 – Multimédia – Projet final SFML"
-author: "Nom de l'étudiant(e) : ____________________"
+author: "Oumar Mohamed Lamine Dicko – NI : A00221609"
 date: "Décembre 2026"
 ---
 
@@ -11,7 +11,7 @@ date: "Décembre 2026"
 
 Le jeu s'affiche en plein écran sur toutes les résolutions grâce à une `sf::View` logique de 1920×1080.
 
-![Menu principal](captures/menu.jpg){width=48%} ![Partie en cours](captures/partie.jpg){width=48%}
+![Menu principal](captures/menu.jpg){width=40%} ![Partie en cours](captures/partie.jpg){width=40%}
 
 # 2. Réalisation des quatre exigences
 
@@ -73,7 +73,7 @@ Autres fonctions créées : `drawMenuOptions()` (réutilisée pour le menu princ
 
 **Tests réalisés** : navigation complète des menus, les trois niveaux, coups à gauche/droite, perte des 3 vies, temps écoulé, ramassage des trois objets, piqûre d'abeille, pause/reprise, saisie du nom, sauvegarde et relecture de `highscores.txt` après relance, rejouer et retour au menu.
 
-![Choix de la difficulté](captures/difficulte.jpg){width=48%} ![Fin de partie et classement](captures/fin_classement.jpg){width=48%}
+![Choix de la difficulté](captures/difficulte.jpg){width=40%} ![Fin de partie et classement](captures/fin_classement.jpg){width=40%}
 
 # 6. Ressources et utilisation de l'IA
 

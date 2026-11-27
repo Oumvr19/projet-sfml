@@ -2,6 +2,8 @@
 
 Version enrichie du jeu Timber (C++17, SFML 3.1).
 
+**Auteur :** Oumar Mohamed Lamine Dicko – NI : A00221609
+
 - `TimberFinal-2026/` : projet Visual Studio (`TimberFinal-2026.sln`), code source, ressources (`graphics/`, `fonts/`, `sound/`) et `highscores.txt`.
 - `Rapport/` : rapport technique (`Rapport_Timber.docx`, `.pdf`, source `RAPPORT.md`) et captures d'écran.
 

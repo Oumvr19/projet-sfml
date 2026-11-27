@@ -1,6 +1,7 @@
 // =============================================================================
 // Timber : La Revanche du Bucheron
 // Version enrichie du jeu Timber (demo du cours INFO4006) - SFML 3.1 / C++17
+// Auteur : Oumar Mohamed Lamine Dicko - NI : A00221609
 //
 // Ajouts par rapport a la version de base :
 //   1. Menu principal (Jouer / Instructions / Meilleurs scores / Quitter)
