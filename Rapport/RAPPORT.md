@@ -69,9 +69,10 @@ Autres fonctions créées : `drawMenuOptions()` (réutilisée pour le menu princ
 * **Collision répétée** : après une perte de vie, la branche du bas est retirée (`Side::NONE`).
 * **Accents** : les chaînes UTF-8 sont converties avec `sf::String::fromUtf8()` et l'option `/utf-8` est ajoutée au projet Visual Studio.
 * **Ressources** : le chemin `"Graphics/arbre2.png"` (G majuscule) a été corrigé ; chaque chargement affiche un message d'erreur clair et le jeu quitte proprement si un fichier manque.
+* **Développement sous Linux** : je travaille sur Linux (Ubuntu), donc le jeu a été compilé et testé avec g++ 13 et SFML 3.1 (`g++ -std=c++17 TimberFinal-2026.cpp -lsfml-graphics -lsfml-window -lsfml-audio -lsfml-system`). Pour que le même code fonctionne aussi sous Windows, `localtime_s` (Windows seulement) est utilisé avec `#ifdef _WIN32` et `localtime_r` sinon, et les chemins respectent les majuscules/minuscules (Linux les distingue). Le projet Visual Studio (`.sln`, `.vcxproj`) est conservé pour l'environnement du cours.
 * **Résolutions d'écran** : une `sf::View` 1920×1080 adapte le jeu à tous les écrans.
 
-**Tests réalisés** : navigation complète des menus, les trois niveaux, coups à gauche/droite, perte des 3 vies, temps écoulé, ramassage des trois objets, piqûre d'abeille, pause/reprise, saisie du nom, sauvegarde et relecture de `highscores.txt` après relance, rejouer et retour au menu.
+**Tests réalisés (sous Linux)** : navigation complète des menus, les trois niveaux, coups à gauche/droite, perte des 3 vies, temps écoulé, ramassage des trois objets, piqûre d'abeille, pause/reprise, saisie du nom, sauvegarde et relecture de `highscores.txt` après relance, rejouer et retour au menu.
 
 ![Choix de la difficulté](captures/difficulte.jpg){width=40%} ![Fin de partie et classement](captures/fin_classement.jpg){width=40%}
 

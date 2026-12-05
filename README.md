@@ -10,7 +10,7 @@ Version enrichie du jeu Timber (C++17, SFML 3.1).
 ## Compiler
 Ouvrir `TimberFinal-2026/TimberFinal-2026.sln` dans Visual Studio 2022, configuration **x64** (SFML installé dans `C:\SFML-3.1.0`), puis F5.
 
-Linux (test) : `g++ -std=c++17 TimberFinal-2026.cpp -lsfml-graphics -lsfml-window -lsfml-audio -lsfml-system -o timber` (lancer depuis le dossier `TimberFinal-2026`).
+Linux (environnement utilisé pour le développement et les tests, SFML 3.1 installé) : `g++ -std=c++17 TimberFinal-2026.cpp -lsfml-graphics -lsfml-window -lsfml-audio -lsfml-system -o timber` (lancer depuis le dossier `TimberFinal-2026`).
 
 ## Commandes
 Menu : flèches Haut/Bas + Entrée. Jeu : flèches Gauche/Droite, P/Espace = pause, Échap = menu.
